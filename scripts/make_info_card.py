@@ -26,8 +26,9 @@ KEY_W = 12  # characters reserved for the key column
 
 # (key, value). Empty key = continuation line; None = blank spacer.
 ROWS = [
-    ("Now", "Forward Deployed Engineer @ Turing Labs (YC W20)"),
-    ("Prev", "Data Scientist Co-op @ Kenvue (Johnson & Johnson)"),
+    ("Now", "Software Engineer @ Stan"),
+    ("Prev", "Forward Deployed Engineer @ Turing Labs (YC W20)"),
+    ("", "Data Scientist Co-op @ Kenvue (Johnson & Johnson)"),
     ("", "Software Engineer Intern @ Savi-Finance"),
     ("School", "University of Toronto"),
     ("", "Computer Science & Statistics (GPA = 3.7)"),

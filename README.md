@@ -14,7 +14,7 @@
       <img src="./parth-ascii.svg" width="300" alt="ASCII portrait of Parth Jairam" /><br>
       <a href="https://www.instagram.com/parth_jairam.exe/"><img src="./instagram-card.svg" width="300" alt="Instagram @parth_jairam.exe: 40K followers, tech &amp; building in public" /></a>
     </td>
-    <td valign="top"><img src="./info-card.svg" width="560" alt="Parth Jairam: Forward Deployed Engineer @ Turing Labs (YC W20), University of Toronto CS &amp; Statistics" /></td>
+    <td valign="top"><img src="./info-card.svg" width="560" alt="Parth Jairam: Software Engineer @ Stan, University of Toronto CS &amp; Statistics" /></td>
   </tr>
 </table>
 
