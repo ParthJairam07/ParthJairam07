@@ -1,14 +1,14 @@
 {
   "user": "ParthJairam07",
-  "fetched_at": "2026-12-22T12:32:23+00:00",
-  "total": 371,
-  "current_streak": 19,
-  "longest_streak": 19,
+  "fetched_at": "2026-12-23T12:07:59+00:00",
+  "total": 376,
+  "current_streak": 20,
+  "longest_streak": 20,
   "best_day": {
     "date": "2026-10-24",
     "count": 55
   },
-  "active_days": 77,
+  "active_days": 78,
   "monthly": {
     "2025-12": 0,
     "2026-01": 8,
@@ -22,7 +22,7 @@
     "2026-09": 4,
     "2026-10": 140,
     "2026-11": 122,
-    "2026-12": 58
+    "2026-12": 63
   },
   "days": [
     {
@@ -1857,6 +1857,11 @@
     },
     {
       "date": "2026-12-22",
+      "count": 5,
+      "level": 2
+    },
+    {
+      "date": "2026-12-23",
       "count": 0,
       "level": 0
     }
